@@ -1,0 +1,16 @@
+/bin/
+/obj/
+/backups/
+/ToneDock-2/
+*.csproj.user
+*_wpftmp.csproj
+/preview.png
+/settings.png
+/mixer.png
+/ToneDock-demo.mp4
+/ToneDock-*-win-x64.zip
+/.vs/
+*.user
+/artifacts/
+/dist/
+/ToneDock-*-source.zip

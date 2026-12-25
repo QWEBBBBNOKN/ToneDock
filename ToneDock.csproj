@@ -1,0 +1,27 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <AssemblyName>ToneDock</AssemblyName>
+    <ApplicationIcon>Assets/ToneDock.ico</ApplicationIcon>
+    <OutputType>WinExe</OutputType>
+    <TargetFramework>net8.0-windows</TargetFramework>
+    <Version>3.7.0</Version>
+    <UseWPF>true</UseWPF>
+    <UseWindowsForms>true</UseWindowsForms>
+    <Nullable>enable</Nullable>
+    <AllowUnsafeBlocks>true</AllowUnsafeBlocks>
+    <DefaultItemExcludes>$(DefaultItemExcludes);backups/**;ToneDock-2/**;checks/**</DefaultItemExcludes>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(ToneDockChecks)'=='true'">
+    <DefineConstants>$(DefineConstants);TD_CHECKS</DefineConstants>
+  </PropertyGroup>
+  <ItemGroup Condition="'$(ToneDockChecks)'=='true'"><Compile Include="checks/Smoke.cs;checks/Demo.cs;checks/QuickTest.cs"/></ItemGroup>
+  <ItemGroup>
+    <Resource Include="Assets/ToneDock.ico;Assets/Headphones.png;Assets/OnEar.png;Assets/Earbuds.png;Assets/Fonts/*.ttf"/>
+    <EmbeddedResource Include="Assets/ToneDock.ico" LogicalName="ToneDock.Tray.ico"/>
+    <Content Include="LICENSE;licenses/Onest-OFL.txt;licenses/Unbounded-OFL.txt" CopyToOutputDirectory="PreserveNewest" CopyToPublishDirectory="PreserveNewest" ExcludeFromSingleFile="true"/>
+  </ItemGroup>
+</Project>
+
+
+
+
